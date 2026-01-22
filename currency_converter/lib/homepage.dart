@@ -45,7 +45,7 @@ class _HomePageState extends State<HomePage>{
             children: [
               Text('INR ${result.toStringAsFixed(3)}',
               style: TextStyle(
-                fontSize: 55,
+                fontSize: 64,
                 fontWeight: FontWeight.bold,
                 color: Color.fromARGB(255,255,255,255),
               ),),
@@ -56,7 +56,7 @@ class _HomePageState extends State<HomePage>{
                   style: TextStyle(
                     color: Colors.black
                   ),
-                  decoration: InputDecoration(
+                    decoration: InputDecoration(
                     hintText: 'Please enter the amount in USD',
                     hintStyle: TextStyle(
                       color: Colors.black
