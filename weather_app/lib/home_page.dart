@@ -25,6 +25,7 @@ class HomePage extends StatelessWidget {
       body: Padding(
         padding: const EdgeInsets.all(16.0),
         child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
              SizedBox(
               width: double.infinity,
@@ -63,7 +64,197 @@ class HomePage extends StatelessWidget {
      
                ),
              ),
-             SizedBox(height: 20,)
+             SizedBox(height: 20,),
+             Text("Weather forecast", style: TextStyle(
+              fontSize: 24,
+              fontWeight: FontWeight.bold
+
+             )),
+             SizedBox(height: 16,),
+             SingleChildScrollView(
+               child: Row(
+                children: [
+                  SizedBox(
+                    width: 120,
+                    child: Card(
+                      elevation: 6,
+                      child: Container(
+                        width: 100,
+                        padding: const EdgeInsets.all(12.0),
+                        child: Column(
+                          children: [
+                            Text("3:00",
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.bold,
+                        
+                            ),
+                            ),
+                            SizedBox(height: 8,),
+                            Icon(Icons.cloud, size: 32,),
+                            SizedBox(height: 8,),
+                            Text("312.12"
+                            
+                            ),
+                          
+                        
+                          ],
+                        ),
+                      ),
+                    ),
+                    
+                  ),
+                  SizedBox(
+                    width: 120,
+                    child: Card(
+                      elevation: 6,
+                      child: Container(
+                        width: 100,
+                        padding: const EdgeInsets.all(12.0),
+                        child: Column(
+                          children: [
+                            Text("3:00",
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.bold,
+                        
+                            ),
+                            ),
+                            SizedBox(height: 8,),
+                            Icon(Icons.cloud, size: 32,),
+                            SizedBox(height: 8,),
+                            Text("312.12"
+                            
+                            ),
+                          
+                        
+                          ],
+                        ),
+                      ),
+                    ),
+                    
+                  ),
+                  SizedBox(
+                    width: 120,
+                    child: Card(
+                      elevation: 6,
+                      child: Container(
+                        width: 100,
+                        padding: const EdgeInsets.all(12.0),
+                        child: Column(
+                          children: [
+                            Text("3:00",
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.bold,
+                        
+                            ),
+                            ),
+                            SizedBox(height: 8,),
+                            Icon(Icons.cloud, size: 32,),
+                            SizedBox(height: 8,),
+                            Text("312.12"
+                            
+                            ),
+                          
+                        
+                          ],
+                        ),
+                      ),
+                    ),
+                    
+                  ),SizedBox(
+                    width: 120,
+                    child: Card(
+                      elevation: 6,
+                      child: Container(
+                        width: 100,
+                        padding: const EdgeInsets.all(12.0),
+                        child: Column(
+                          children: [
+                            Text("3:00",
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.bold,
+                        
+                            ),
+                            ),
+                            SizedBox(height: 8,),
+                            Icon(Icons.cloud, size: 32,),
+                            SizedBox(height: 8,),
+                            Text("312.12"
+                            
+                            ),
+                          
+                        
+                          ],
+                        ),
+                      ),
+                    ),
+                    
+                  ),SizedBox(
+                    width: 120,
+                    child: Card(
+                      elevation: 6,
+                      child: Container(
+                        width: 100,
+                        padding: const EdgeInsets.all(12.0),
+                        child: Column(
+                          children: [
+                            Text("3:00",
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.bold,
+                        
+                            ),
+                            ),
+                            SizedBox(height: 8,),
+                            Icon(Icons.cloud, size: 32,),
+                            SizedBox(height: 8,),
+                            Text("312.12"
+                            
+                            ),
+                          
+                        
+                          ],
+                        ),
+                      ),
+                    ),
+                    
+                  ),SizedBox(
+                    width: 120,
+                    child: Card(
+                      elevation: 6,
+                      child: Container(
+                        width: 100,
+                        padding: const EdgeInsets.all(12.0),
+                        child: Column(
+                          children: [
+                            Text("3:00",
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.bold,
+                        
+                            ),
+                            ),
+                            SizedBox(height: 8,),
+                            Icon(Icons.cloud, size: 32,),
+                            SizedBox(height: 8,),
+                            Text("312.12"
+                            
+                            ),
+                          
+                        
+                          ],
+                        ),
+                      ),
+                    ),
+                    
+                  )
+                ],
+               ),
+             )
+             
           ],
         ),
       ),
