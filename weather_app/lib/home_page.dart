@@ -72,187 +72,38 @@ class HomePage extends StatelessWidget {
              )),
              SizedBox(height: 16,),
              SingleChildScrollView(
+              scrollDirection: Axis.horizontal,
                child: Row(
                 children: [
-                  SizedBox(
-                    width: 120,
-                    child: Card(
-                      elevation: 6,
-                      child: Container(
-                        width: 100,
-                        padding: const EdgeInsets.all(12.0),
-                        child: Column(
-                          children: [
-                            Text("3:00",
-                            style: TextStyle(
-                              fontSize: 16,
-                              fontWeight: FontWeight.bold,
-                        
-                            ),
-                            ),
-                            SizedBox(height: 8,),
-                            Icon(Icons.cloud, size: 32,),
-                            SizedBox(height: 8,),
-                            Text("312.12"
-                            
-                            ),
-                          
-                        
-                          ],
-                        ),
-                      ),
-                    ),
+                  HourlyForcast(),
+                  HourlyForcast(),
+                  HourlyForcast(),
+                  HourlyForcast(),
+                  HourlyForcast(),
+                  HourlyForcast(),
+               
+               
                     
-                  ),
-                  SizedBox(
-                    width: 120,
-                    child: Card(
-                      elevation: 6,
-                      child: Container(
-                        width: 100,
-                        padding: const EdgeInsets.all(12.0),
-                        child: Column(
-                          children: [
-                            Text("3:00",
-                            style: TextStyle(
-                              fontSize: 16,
-                              fontWeight: FontWeight.bold,
-                        
-                            ),
-                            ),
-                            SizedBox(height: 8,),
-                            Icon(Icons.cloud, size: 32,),
-                            SizedBox(height: 8,),
-                            Text("312.12"
-                            
-                            ),
-                          
-                        
-                          ],
-                        ),
-                      ),
-                    ),
-                    
-                  ),
-                  SizedBox(
-                    width: 120,
-                    child: Card(
-                      elevation: 6,
-                      child: Container(
-                        width: 100,
-                        padding: const EdgeInsets.all(12.0),
-                        child: Column(
-                          children: [
-                            Text("3:00",
-                            style: TextStyle(
-                              fontSize: 16,
-                              fontWeight: FontWeight.bold,
-                        
-                            ),
-                            ),
-                            SizedBox(height: 8,),
-                            Icon(Icons.cloud, size: 32,),
-                            SizedBox(height: 8,),
-                            Text("312.12"
-                            
-                            ),
-                          
-                        
-                          ],
-                        ),
-                      ),
-                    ),
-                    
-                  ),SizedBox(
-                    width: 120,
-                    child: Card(
-                      elevation: 6,
-                      child: Container(
-                        width: 100,
-                        padding: const EdgeInsets.all(12.0),
-                        child: Column(
-                          children: [
-                            Text("3:00",
-                            style: TextStyle(
-                              fontSize: 16,
-                              fontWeight: FontWeight.bold,
-                        
-                            ),
-                            ),
-                            SizedBox(height: 8,),
-                            Icon(Icons.cloud, size: 32,),
-                            SizedBox(height: 8,),
-                            Text("312.12"
-                            
-                            ),
-                          
-                        
-                          ],
-                        ),
-                      ),
-                    ),
-                    
-                  ),SizedBox(
-                    width: 120,
-                    child: Card(
-                      elevation: 6,
-                      child: Container(
-                        width: 100,
-                        padding: const EdgeInsets.all(12.0),
-                        child: Column(
-                          children: [
-                            Text("3:00",
-                            style: TextStyle(
-                              fontSize: 16,
-                              fontWeight: FontWeight.bold,
-                        
-                            ),
-                            ),
-                            SizedBox(height: 8,),
-                            Icon(Icons.cloud, size: 32,),
-                            SizedBox(height: 8,),
-                            Text("312.12"
-                            
-                            ),
-                          
-                        
-                          ],
-                        ),
-                      ),
-                    ),
-                    
-                  ),SizedBox(
-                    width: 120,
-                    child: Card(
-                      elevation: 6,
-                      child: Container(
-                        width: 100,
-                        padding: const EdgeInsets.all(12.0),
-                        child: Column(
-                          children: [
-                            Text("3:00",
-                            style: TextStyle(
-                              fontSize: 16,
-                              fontWeight: FontWeight.bold,
-                        
-                            ),
-                            ),
-                            SizedBox(height: 8,),
-                            Icon(Icons.cloud, size: 32,),
-                            SizedBox(height: 8,),
-                            Text("312.12"
-                            
-                            ),
-                          
-                        
-                          ],
-                        ),
-                      ),
-                    ),
-                    
-                  )
                 ],
                ),
+             ),
+             SizedBox(height: 20,),
+             Text("Additional information", style: TextStyle(
+              fontSize: 24,
+              fontWeight: FontWeight.bold
+
+             )),
+             SizedBox(height: 8,),
+             Row(
+              mainAxisAlignment: MainAxisAlignment.spaceAround,
+              children: [
+                AddInfo(icon: Icons.water_drop, label: "Humidity", value: "91",),
+                AddInfo(icon: Icons.air, label: "Wind Speed", value: "6.1",),
+                AddInfo(icon: Icons.beach_access, label:"Pressure" , value: "1000"),
+
+
+
+              ],
              )
              
           ],
@@ -260,5 +111,80 @@ class HomePage extends StatelessWidget {
       ),
       
     );
+  }
+}
+
+class AddInfo extends StatelessWidget {
+  final IconData icon;
+  final String label;
+  final String value;
+  const AddInfo({
+    super.key,
+    required this.icon,
+    required this.label,
+    required this.value,
+
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      children: [
+        Icon(icon, size: 32,),
+        SizedBox(height: 6),
+        Text(label),
+        SizedBox(height: 6),
+        Text(value, style: TextStyle(
+          fontSize: 16,
+          fontWeight: FontWeight.bold,
+        ),),
+    
+    
+    
+      ],
+    );
+  }
+}
+class HourlyForcast extends StatelessWidget {
+  final String time;
+  final String temperature;
+  final IconData icon;
+  const HourlyForcast({super.key,
+  required this.time,
+  required this.temperature,
+  required this.icon,
+
+  });
+  
+
+  @override
+  Widget build(BuildContext context) {
+    return Card(
+                    elevation: 6,
+                    child: Container(
+                      width: 110,
+                      padding: const EdgeInsets.all(12.0),
+                      child: Column(
+                        children: [
+                          Text(time,
+                          style: TextStyle(
+                            fontSize: 16,
+                            fontWeight: FontWeight.bold,
+                      
+                          ),
+                          ),
+                          SizedBox(height: 8,),
+                          Icon(icon, size: 32,),
+                          SizedBox(height: 8,),
+                          Text(temperature
+                          
+                          ),
+                        
+                      
+                        ],
+                      ),
+                    ),
+                  );
+                
   }
 }
