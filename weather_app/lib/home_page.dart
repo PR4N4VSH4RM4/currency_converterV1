@@ -130,15 +130,17 @@ class _HomePageState extends State<HomePage> {
                         temperature: data['list'][i+1]['main']['temp'].toString(),
 
                       ),
-                    
-                    
-
-                 
-                 
-                      
+ 
                   ],
                  ),
                ),
+              // ListView.builder(itemCount: 5,
+              // itemBuilder: (context, index) {
+              //   final HourlyForcast = data['list'][index+1];
+              //   final 
+
+              // },
+              // ),
                SizedBox(height: 20,),
                Text("Additional information", style: TextStyle(
                 fontSize: 24,
